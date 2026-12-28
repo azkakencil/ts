@@ -1,0 +1,75 @@
+# Baseline Profile for LutStudio (com.aistudio.lutstudio.kqzmpw)
+# Hand-curated startup and hot-path scrolling rules for Jetpack Compose + LutPreviewEngine.
+# Automatically compiled and packaged into release APK/AAB by AGP & androidx.profileinstaller.
+# Tip: On a physical device/emulator, refine with a Macrobenchmark BaselineProfileRule run.
+
+# App startup & DI
+Lcom/example/LutStudioApp;
+HSPLcom/example/LutStudioApp;->onCreate()V
+Lcom/example/MainActivity;
+HSPLcom/example/MainActivity;->onCreate(Landroid/os/Bundle;)V
+Lcom/example/MainActivityKt;
+HSPLcom/example/MainActivityKt;->**(**)**
+
+# AI App Check startup initialization
+Lcom/example/ai/AppCheckInitKt;
+HSPLcom/example/ai/AppCheckInitKt;->configureAppCheck(**)V
+
+# Theme & Glass mode resolution
+Lcom/example/ui/theme/GlassEffectMode;
+Lcom/example/ui/theme/ThemeKt;
+HSPLcom/example/ui/theme/ThemeKt;->resolveEffectiveGlassMode(**)Lcom/example/ui/theme/GlassEffectMode;
+HSPLcom/example/ui/theme/ThemeKt;->LutStudioTheme(**)V
+Lcom/example/ui/theme/ColorKt;
+Lcom/example/ui/theme/TypeKt;
+
+# Core fluid glass surfaces & navigation
+Lcom/example/ui/components/FluidGlassKt;
+HSPLcom/example/ui/components/FluidGlassKt;->FluidLabBackground(**)V
+HSPLcom/example/ui/components/FluidGlassKt;->GlassSurface(**)V
+HSPLcom/example/ui/components/FluidGlassKt;->PrimaryGradientButton(**)V
+Lcom/example/ui/components/LiquidNavigationKt;
+HSPLcom/example/ui/components/LiquidNavigationKt;->FloatingGlassBottomBar(**)V
+Lcom/example/ui/components/InteractiveControlsKt;
+HSPLcom/example/ui/components/InteractiveControlsKt;->SpringPressable(**)V
+HSPLcom/example/ui/components/InteractiveControlsKt;->LiquidFavoriteButton(**)V
+
+# Startup splash overlay
+Lcom/example/ui/components/LensOpeningSplashKt;
+HSPLcom/example/ui/components/LensOpeningSplashKt;->LensOpeningSplashOverlay(**)V
+
+# Grid & carousel cards
+Lcom/example/ui/components/LutCardKt;
+HSPLcom/example/ui/components/LutCardKt;->LutPreviewThumbnail(**)V
+HSPLcom/example/ui/components/LutCardKt;->LutGridCard(**)V
+HSPLcom/example/ui/components/LutCardKt;->CardDownloadButton(**)V
+
+# Primary screens
+Lcom/example/ui/screens/HomeScreenKt;
+HSPLcom/example/ui/screens/HomeScreenKt;->HomeScreen(**)V
+Lcom/example/ui/screens/ExploreScreenKt;
+HSPLcom/example/ui/screens/ExploreScreenKt;->ExploreScreen(**)V
+Lcom/example/ui/screens/CollectionScreenKt;
+HSPLcom/example/ui/screens/CollectionScreenKt;->CollectionScreen(**)V
+Lcom/example/ui/screens/DetailScreenKt;
+HSPLcom/example/ui/screens/DetailScreenKt;->DetailScreen(**)V
+
+# Floating AI overlay
+Lcom/example/ui/components/LutStudioAiOverlayKt;
+HSPLcom/example/ui/components/LutStudioAiOverlayKt;->LutStudioAiOverlay(**)V
+
+# Preview engine & LUT core
+Lcom/example/data/preview/LutPreviewEngine;
+HSPLcom/example/data/preview/LutPreviewEngine;->getOrRenderPreview(**)Ljava/lang/Object;
+HSPLcom/example/data/preview/LutPreviewEngine;->loadSampleBitmap(**)Ljava/lang/Object;
+HSPLcom/example/data/preview/LutPreviewEngine;->applyLutToBitmap(**)Ljava/lang/Object;
+Lcom/example/domain/lut/CubeLut;
+HSPLcom/example/domain/lut/CubeLut;->sampleTetrahedral(FFF[F)V
+
+# Preferences & boot flags
+Lcom/example/data/local/PreferencesManager;
+HSPLcom/example/data/local/PreferencesManager;->readBootFlags()Lcom/example/data/local/BootFlags;
+
+# Main ViewModel
+Lcom/example/ui/MainViewModel;
+HSPLcom/example/ui/MainViewModel;->**(**)**
